@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T06:04:09Z",
+  "generated_at": "2026-12-28T06:04:22Z",
   "source": "Hagezi Pro Mini",
   "source_url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/pro.mini-onlydomains.txt",
   "mirror_url": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/wildcard/pro.mini-onlydomains.txt",
-  "domain_count": 124547,
-  "sha256": "89a95058160857bb5c0841594feb237905ebcf5f5fdfb9bcd969b24d04406e00"
+  "domain_count": 122175,
+  "sha256": "7bd09a1a279f724ef03582dabfc91f4c59858407004fb27bbdb58d8e86d195d5"
 }
